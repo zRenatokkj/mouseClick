@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Click</title>
+</head>
+<body>
+    <div id="area">...</div>
+    <script>
+        var A = window.document.getElementById("area")
+
+        A.addEventListener('click', clicar)
+        A.addEventListener('mouseenter', entrar)
+        A.addEventListener('mouseout', sair)
+
+        function clicar() {
+            A.innerText = "Você Clicou!!!"
+            A.style.color = "yellow"
+            A.style.backgroundColor = "red"
+        }
+
+        function entrar() {
+            A.innerText = "Mouse In!!!"
+            A.style.color = "white"
+            A.style.backgroundColor = "black"
+        }
+
+        function sair() {
+            A.innerText = "Mouse out!!!"
+            A.style.color = "black"
+            A.style.backgroundColor = "gray"
+        }
+    </script>
+</body>
+</html>
